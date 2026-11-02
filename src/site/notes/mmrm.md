@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/mmrm/","title":"重複測量混合模型","tags":["statistics/LMM","guideline"],"created":"2026-10-06T16:25","updated":"2026-10-06T16:46","dg-note-properties":{"date":"2026-10-06T16:25","lastmod":"2026-10-06T16:46","aliases":["Mixed Models for Repeated Measures","MMRM"],"tags":["statistics/LMM","guideline"],"title":"重複測量混合模型"}}
+{"dg-publish":true,"permalink":"/mmrm/","title":"重複測量混合模型","tags":["statistics/LMM","guideline"],"created":"2026-10-06T16:25","updated":"2026-10-12T15:16","dg-note-properties":{"date":"2026-10-06T16:25","lastmod":"2026-10-12T15:16","aliases":["Mixed Models for Repeated Measures","MMRM"],"tags":["statistics/LMM","guideline"],"title":"重複測量混合模型"}}
 ---
 
 
@@ -104,7 +104,7 @@ UN 的參數較多，在小樣本或資料稀疏時可能收斂失敗。統計�
 
 #### 檢視缺失資料並規劃敏感度分析
 
-研究團隊應整理各組在各次訪視的缺失情況、缺失原因及退出模式，評估 MAR 是否合理，並規劃對應的敏感度分析。模型能使用不完整資料，仍不減少持續追蹤與記錄缺失原因的重要性。[1]
+研究團隊應整理各組在各次訪視的缺失情況、缺失原因及退出模式，評估 MAR 是否合理，並規劃對應的敏感度分析（[[sensitivity analysis\|sensitivity analysis]]）。模型能使用不完整資料，仍不減少持續追蹤與記錄缺失原因的重要性。[1]
 
 ### 1.4 使用 MMRM 後，如何報告設定與結果？
 
