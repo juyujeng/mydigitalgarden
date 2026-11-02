@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/references/@haiderSyntheticPatientPhysician2025/","title":"Synthetic Patient–Physician Conversations Simulated by Large Language Models: A Multi-Dimensional Evaluation","tags":["references","large-language-model","communication","medical-education","synthetic-data"],"created":"2026-11-02T14:33","updated":"2026-11-02T14:44","dg-note-properties":{"title":"Synthetic Patient–Physician Conversations Simulated by Large Language Models: A Multi-Dimensional Evaluation","author":"Syed Ali Haider、Srinivasagam Prabha、Cesar Abraham Gomez-Cabello、Sahar Borna、Ariana Genovese、Maissa Trabilsy、Bernardo G. Collaco、Nadia G. Wood、Sanjay Bagaria、Cui Tao、Antonio Jorge Forte","year":2025,"citekey":"haiderSyntheticPatientPhysician2025","doi":"10.3390/s25144305","date":"2026-11-02T14:33","lastmod":"2026-11-02T14:44","tags":["references","large-language-model","communication","medical-education","synthetic-data"]}}
+{"dg-publish":true,"permalink":"/references/@haiderSyntheticPatientPhysician2025/","title":"Synthetic Patient–Physician Conversations Simulated by Large Language Models: A Multi-Dimensional Evaluation","tags":["references","large-language-model","communication","medical-education","synthetic-data"],"created":"2026-11-02T14:33","updated":"2026-11-02T15:35","dg-note-properties":{"title":"Synthetic Patient–Physician Conversations Simulated by Large Language Models: A Multi-Dimensional Evaluation","author":"Syed Ali Haider、Srinivasagam Prabha、Cesar Abraham Gomez-Cabello、Sahar Borna、Ariana Genovese、Maissa Trabilsy、Bernardo G. Collaco、Nadia G. Wood、Sanjay Bagaria、Cui Tao、Antonio Jorge Forte","year":2025,"citekey":"haiderSyntheticPatientPhysician2025","doi":"10.3390/s25144305","date":"2026-11-02T14:33","lastmod":"2026-11-02T15:35","tags":["references","large-language-model","communication","medical-education","synthetic-data"]}}
 ---
 
 
@@ -14,7 +14,7 @@
 1. 醫療教育需要能練習病史詢問、共同決策與同理溝通的模擬情境；醫療對話系統也需要對話資料供開發與測試。
 2. 真實醫病逐字稿涉及敏感資訊，取得、同意與去識別化的成本限制了資料使用。
 3. 大型語言模型可憑提示生成虛構對話，但讀起來流暢，仍不足以判定醫療內容、互動與教學用途是否適當。
-4. 作者指出，既有研究多由病歷或結構化資料生成對話，尚缺以無示範的提示、結合臨床評閱的多面向比較。因此選擇兼具技術說明、身體意象與情緒議題的整形外科作為測試情境（pp. 2–3）。
+4. 作者指出，既有研究多由病歷或結構化資料生成對話，尚缺少結合零樣本提示（zero-shot prompt）與臨床評閱的研究。零樣本提示是指只給模型任務指令，不提供示範對話。為此，本研究選擇兼具技術說明、身體意象與情緒議題的整形外科作為測試情境（pp. 2–3）。
 
 ## 做了什麼？
 
